@@ -1,124 +1,56 @@
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=HisokaMorou001.HisokaMorou001" />
-</div>
 
-<h1 align="center">👋 Diego Zani</h1>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=HisokaMorou001.HisokaMorou001" />
 
-<p align="center">
-  💻 Computer Science Student • 🚀 Software Developer • 🌍 Open Source Enthusiast
-</p>
+#  Diego Zani
 
-<p align="center">
-  Passionate about software development, problem solving and modern technologies.
-</p>
+**Computer Science Student • Software Developer • Open Source Enthusiast**
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About
 
-I'm a Computer Science student who enjoys building software, exploring new technologies and continuously improving as a developer.
-
-My interests include:
-
-* Full Stack Development
-* Software Engineering
-* Open Source
-* Artificial Intelligence
-* Linux & System Administration
-
-When I'm not coding, you'll probably find me learning something new, working on personal projects or exploring the latest tech trends.
-
----
-
-## 🚀 Current Project
-
-I'm currently working on **Your Project Name**.
-
-A project focused on creating useful and modern solutions while improving my development skills.
-
-👉 Check out the repository and follow its progress.
-
----
-
-## 🌐 Contact Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:YOURMAIL@example.com" target="_blank">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://github.com/HisokaMorou001" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
+I’m a Computer Science student passionate about software development, focused on building efficient solutions and improving my skills through projects and modern technologies.
 
 ---
 
 ## 🛠️ Tech Stack
 
-<div align="center">
+<a href="https://www.java.com/" target="_blank"><img src="https://skillicons.dev/icons?i=java" height="48" /></a>
+<a href="https://www.python.org/" target="_blank"><img src="https://skillicons.dev/icons?i=python" height="48" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://skillicons.dev/icons?i=html" height="48" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://skillicons.dev/icons?i=css" height="48" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://skillicons.dev/icons?i=javascript" height="48" /></a>
+<a href="https://en.cppreference.com/w/c" target="_blank"><img src="https://skillicons.dev/icons?i=c" height="48" /></a>
+<a href="https://isocpp.org/" target="_blank"><img src="https://skillicons.dev/icons?i=cpp" height="48" /></a>
+<a href="https://vuejs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=vue" height="48" /></a>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="55" alt="c logo" />
-<img width="12" />
+<br/>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="55" alt="java logo" />
-<img width="12" />
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="55" alt="python logo" />
-<img width="12" />
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="55" alt="javascript logo" />
-<img width="12" />
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="55" alt="html logo" />
-<img width="12" />
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="55" alt="css logo" />
-<img width="12" />
-
-<img src="https://skillicons.dev/icons?i=nextjs" height="55" alt="nextjs logo" />
-<img width="12" />
-
-<img src="https://skillicons.dev/icons?i=tailwind" height="55" alt="tailwind logo" />
-<img width="12" />
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="55" alt="mysql logo" />
-<img width="12" />
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="55" alt="linux logo" />
-<img width="12" />
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="55" alt="bash logo" />
-<img width="12" />
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="55" alt="git logo" />
-<img width="12" />
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="55" alt="vscode logo" />
-
-</div>
+<a href="https://nuxt.com/" target="_blank"><img src="https://skillicons.dev/icons?i=nuxtjs" height="48" /></a>
+<a href="https://astro.build/" target="_blank"><img src="https://skillicons.dev/icons?i=astro" height="48" /></a>
+<a href="https://www.docker.com/" target="_blank"><img src="https://skillicons.dev/icons?i=docker" height="48" /></a>
+<a href="https://git-scm.com/" target="_blank"><img src="https://skillicons.dev/icons?i=git" height="48" /></a>
+<a href="https://code.visualstudio.com/" target="_blank"><img src="https://skillicons.dev/icons?i=vscode" height="48" /></a>
+<a href="https://www.kernel.org/" target="_blank"><img src="https://skillicons.dev/icons?i=linux" height="48" /></a>
+<a href="https://archlinux.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/archlinux/archlinux-original.svg" height="48" /></a>
+<a href="https://www.postgresql.org/" target="_blank"><img src="https://skillicons.dev/icons?i=postgres" height="48" /></a>
+<a href="https://mariadb.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" height="48" /></a>
+<a href="https://godotengine.org/" target="_blank"><img src="https://skillicons.dev/icons?i=godot" height="48" /></a>
 
 ---
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=HisokaMorou001&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=HisokaMorou001&show_icons=true&theme=default&hide_border=true&bg_color=ffffff&title_color=000000&text_color=000000&icon_color=000000" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HisokaMorou001&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HisokaMorou001&layout=compact&theme=default&hide_border=true&bg_color=ffffff&title_color=000000&text_color=000000&icon_color=000000" />
 
-</div>
+</p>
 
 ---
-
-<div align="center">
 
 ⭐ Thanks for visiting my profile!
 
